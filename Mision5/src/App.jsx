@@ -9,25 +9,61 @@ function App() {
 
   return (
     <>
-      <p class="text-gray-700">Texto gris oscuro</p>
-      <div class="bg-emerald-500">Fondo esmeralda</div>
-      <div class="border border-red-400">Borde rojo</div>
-
-      <div class="bg-black/50"></div>
-      <p class="text-blue-600/75">Semitransparente</p>
-
       <article class="bg-marca border border-radioTarjeta p-spacing color-white mb-spacing">Hola</article>
 
 
 
 
-      <div>
-        <article class="max-w-sm rounded-xl border border-gray-200 shadow-md overflow-hidde">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 p-6">
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
           <div class="p-6">
-          <h2 class="text-xl font-bold mb-2">Título de la tarjeta</h2>
-          <p class="text-gray-600 mb-4">Una breve descripción del contenido.</p>
+            <h2 class="text-xl font-bold mb-2">Jômon</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
           </div>
         </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/yayoi.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Jômon</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidden  bg-center bg-cover bg-[linear-gradient(to_bottom,transparent_50%,black),url(/src/assets/kofun.jpg)]">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Yayoi</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Kofun</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Asuka</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Nara</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Heian</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-2">Kamakura</h2>
+            <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
+          </div>
+        </article>
+
       </div>
       
 
