@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './App.css'
 
 function Articulo(foto='Jomon', Period){
-  const base = `h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidden  bg-center bg-cover bg-[linear-gradient(to_bottom,transparent_50%,black),url(/src/assets/${String(foto)}.jpg)]`
+  const base = `h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidden  bg-center bg-cover bg-[linear-gradient(to_bottom,transparent_50%,black),url(/src/assets/Periods/${String(foto)}.jpg)]`
   console.log(foto);
   return(
     <article className={`${base}`}>
@@ -32,7 +32,7 @@ function App() {
 
       <Articulo foto="Asuka" Asuka></Articulo>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 p-6">
-        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/jomon.jpg)] ">
+        <article class=" h-30 w-full rounded-xl border border-gray-200 shadow-md overflow-hidde bg-center bg-cover bg-[url(/src/assets/Periods/jomon.jpg)] ">
           <div class="p-6">
             <h2 class="text-xl font-bold mb-2">Jômon</h2>
             <p class="text-gray-600 mb-4">14.000 BCE - 300 BCE</p>
