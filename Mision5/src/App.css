@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 @theme {
---color-marca: #6d28d9;
---radio: 10vh;
---spacing: 10px;
+    
 }
 
