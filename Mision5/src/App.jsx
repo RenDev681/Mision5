@@ -93,10 +93,21 @@ function App() {
         </div>
         
         {/*Footer*/}
-        <footer>
+        <footer className="bg-gray-950 px-6 py-10 text-white dark:bg-red-950 dark:text-black">
 
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
 
-        </footer>
+          <div>
+            <h2 className="text-xl font-bold">
+              Japan Fundation 
+            </h2>
+          </div>
+          <p className="text-sm text-gray-500">
+            © 2026 Japan Fundation
+          </p>
+
+        </div>
+      </footer>
       </div>
     </>
   )
