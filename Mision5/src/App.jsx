@@ -55,14 +55,14 @@ function App() {
 
           <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
-            <a href="#" className="text-2xl font-bold tracking-wider">日本 <span className="text-red-600 font-japan">Japan</span></a>
+            <a href="#" className="text-2xl font-bold tracking-wider">日本 <span className="text-japan font-japan">Japan</span></a>
             <button onClick={() => setMenuAbierto(!menuAbierto)} className="md:hidden text-2xl">
               {menuAbierto ? "✕" : "☰"}
             </button>
 
             <div className="hidden items-center gap-8 md:flex">
-              <a href="#inicio" className="hover:text-red-600">Inicio</a>
-              <a href="#periodos" className="hover:text-red-600">Periodos</a>
+              <a href="#inicio" className="hover:text-japan">Inicio</a>
+              <a href="#periodos" className="hover:text-japan">Periodos</a>
             </div>
 
             <button onClick={modoOscuro} className="rounded-full bg-gray-200 px-4 py-2 text-sm font-medium hover:bg-gray-300 dark:bg-gray-800 dark:hover:bg-gray-700">
@@ -85,9 +85,9 @@ function App() {
         </header>
         
         {/*Hero*/}
-        <section id='inicio' className="flex w-full  min-h-[550px] h-130 px-6 bg-no-repeat bg-cover bg-[url(/src/assets/light.jpg)] dark:bg-[url(/src/assets/dark.jpg)]">
+        <section id='inicio' className="flex w-full  min-h-[550px] px-6 bg-no-repeat bg-cover bg-[url(/src/assets/light.jpg)] dark:bg-[url(/src/assets/dark.jpg)]">
           <div className="flex mx-auto w-full max-w-7xl flex-col items-start py-20 text-white">
-            <p className="mb-4 font-semibold uppercase tracking-[0.3em] text-red-400">
+            <p className="mb-4 font-semibold uppercase tracking-[0.3em] text-japan">
               Historia y cultura japonesa
             </p>
 
@@ -95,14 +95,14 @@ function App() {
               Toda la historia de Japón, desde el 14.000 BCE - Actualidad
             </h1>
 
-            <a href="#periodos" className="mt-8 inline-block rounded-lg bg-red-600 px-8 py-4 font-bold text-white transition hover:bg-red-700">
+            <a href="#periodos" className="mt-8 inline-block rounded-lg bg-japan px-8 py-4 font-bold text-white transition hover:bg-red-700">
               Explorar periodos
             </a>
           </div>
         </section>  
 
 
-        <div id='periodos' className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 p-6">
+        <div id='periodos' className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-3 p-6">
           
           {periodos.map((item) => (<Articulo key={item.period} period={item.period} years={item.years}/>))}
         </div>
