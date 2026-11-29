@@ -4,7 +4,7 @@ Misión M5 · Pixel Perfect — Web Development I.
 
 ## Cómo probarlo
 Al entrar en la página puedes ver el header, el cual es sticky, así que te sigue durante toda la página, en este header, encontraras un botón que pone modo, el cual, si le pulsas cambia entre modo oscuro y modo claro. Este cambia la imagen del hero, asi como el color de fondo de la página y el color de las letras.
-Despues puedes ver un hero con una imagen y texto que te resumen de qué va la página, y despues de esto ya sí que puedes ver los periodos de la historia japonesa
+Despues puedes ver un hero con una imagen y texto que te resumen de qué va la página, y despues de esto ya sí que puedes ver los periodos de la historia japonesa. Cuando haces más pequeña la página, como en un teléfono, el menu que sale en la parte superior, en el cual, si pulsas los botones de Incio y Periodos te llevan a la sección de eso, se convierte en un menu de hamburguesa.
 
 ## Uso de IA
 La IA solo fue usada para pedir ayuda con la función de Articulo, la cual despues de intentarlo mucho no conseguia que me funcionara, así que le pedí a ChatGPT que me ayudara a ver como podía hacerla bien, y ya con eso me funcionó. Pero una cosa que me decía, es que pusiera tres parametros de entrada, el Nombre de la imagen, el periodo y los años, entonces decidí juntar lo del nombre de imagen y el periodo
